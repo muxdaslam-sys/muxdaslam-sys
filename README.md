@@ -35,8 +35,10 @@ public class Profile
 {
     public string Name       => "Muhammed Aslam";
     public string Role       => ".NET & Angular Full Stack Developer";
-    public string CoreStack  => "C# | ASP.NET Core Web API | Angular | SQL Server";
-    public string Highlights => "10,000+ Concurrency WebSockets | <0.5ms Filtered B-Trees";
+    public string CoreStack  => "C# | .NET 8 Web API | Angular 19 | SQL Server | SignalR";
+    public string CloudInfra => "Azure Container Apps | Bicep IaC | Docker | CodeQL & Trivy";
+    public string Highlights => "10,000+ Concurrent WebSockets | <0.5ms SQL | 103 Automated Tests";
+    public string Flagship   => "VitalQ v1.0.0 (Live on Azure) | JobNest | CozaStore";
     public string Portfolio  => "https://muxdaslam-sys.github.io/Portfolio/";
 }
 ```
@@ -46,7 +48,13 @@ public class Profile
   <!-- MODERN UNIFIED TECH DOCK -->
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,rxjs,tailwind,azure,githubactions,git,postman" alt="Tech Stack" />
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,rxjs,tailwind,azure,docker,githubactions,git,postman" alt="Tech Stack" />
+    </a>
+  </p>
+
+  <p>
+    <a href="https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io">
+      <img src="https://img.shields.io/badge/VitalQ_v1.0.0-Live_on_Azure-0284c7?style=flat-square&logo=microsoftazure&logoColor=white" alt="VitalQ Live" />
     </a>
   </p>
 
