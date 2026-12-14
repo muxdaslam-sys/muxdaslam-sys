@@ -37,7 +37,7 @@ public class Profile
     public string Role       => ".NET & Angular Full Stack Developer";
     public string CoreStack  => "C# | .NET 8 Web API | Angular 19 | SQL Server | SignalR";
     public string CloudInfra => "Azure Container Apps | Bicep IaC | Docker | CodeQL & Trivy";
-    public string Highlights => "10,000+ Concurrent WebSockets | <0.5ms SQL | 105 Automated Tests";
+    public string Highlights => "10,000+ Concurrent WebSockets | <0.5ms SQL | 109 Automated Tests";
     public string Flagship   => "VitalQ v1.1.0 (Live on Azure) | JobNest | CozaStore";
     public string Portfolio  => "https://muxdaslam-sys.github.io/Portfolio/";
 }
