@@ -8,7 +8,7 @@
   <!-- QUICK HIRING PILLS -->
   <p>
     <code>📍 Kochi, Kerala</code> &nbsp;•&nbsp; 
-    <code>⏱️ 30 Days Notice (Serving)</code> &nbsp;•&nbsp; 
+    <code>🚀 Open to .NET & Angular Roles</code> &nbsp;•&nbsp; 
     <code>⚡ Real-Time SignalR & <0.5ms SQL</code>
   </p>
 
